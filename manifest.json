@@ -1,20 +1,20 @@
 {
-  "name": "Sandra Nails Studio",
-  "short_name": "Sandra Nails",
+  "name": "Sheyla-Nails",
+  "short_name": "Sheyla",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/sandranails-studio/",
-  "scope": "/sandranails-studio/",
+  "start_url": "/sheyla_nails/",
+  "scope": "/sheyla_nails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/sandranails-studio/icons/icon-192x192.png",
+      "src": "/sheyla_nails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/sandranails-studio/icons/icon-512x512.png",
+      "src": "/sheyla_nails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
